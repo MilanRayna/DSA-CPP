@@ -31,6 +31,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/MilanRayna/DSA-CPP/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
 | [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
@@ -57,4 +58,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/MilanRayna/DSA-CPP/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
