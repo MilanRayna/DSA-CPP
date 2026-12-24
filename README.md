@@ -33,6 +33,7 @@
 | ------- | ------- |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
 | [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
+| [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -45,10 +46,12 @@
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 ## Sieve Theory
 | Problem Name | Difficulty |
