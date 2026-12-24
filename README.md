@@ -36,6 +36,7 @@
 | [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/MilanRayna/DSA-CPP/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -49,6 +50,7 @@
 | ------- | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/MilanRayna/DSA-CPP/tree/main/2413-smallest-even-multiple/) | Easy |
 ## Prime Factorization
 | Problem Name | Difficulty |
 | ------- | ------- |
