@@ -32,6 +32,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
+| [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
