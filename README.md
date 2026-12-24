@@ -33,8 +33,25 @@
 | ------- | ------- |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
 | [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
+| [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
