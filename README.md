@@ -34,6 +34,7 @@
 | [0319-bulb-switcher](https://github.com/MilanRayna/DSA-CPP/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/MilanRayna/DSA-CPP/tree/main/0367-valid-perfect-square/) | Easy |
 | [0507-perfect-number](https://github.com/MilanRayna/DSA-CPP/tree/main/0507-perfect-number/) | Easy |
+| [1071-greatest-common-divisor-of-strings](https://github.com/MilanRayna/DSA-CPP/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/MilanRayna/DSA-CPP/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1952-three-divisors](https://github.com/MilanRayna/DSA-CPP/tree/main/1952-three-divisors/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MilanRayna/DSA-CPP/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
@@ -73,9 +74,15 @@
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/MilanRayna/DSA-CPP/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MilanRayna/DSA-CPP/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/MilanRayna/DSA-CPP/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/MilanRayna/DSA-CPP/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/MilanRayna/DSA-CPP/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 <!---LeetCode Topics End-->
